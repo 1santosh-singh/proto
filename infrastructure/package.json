@@ -1,0 +1,15 @@
+{
+  "name": "devpilot-infrastructure",
+  "version": "1.0.0",
+  "scripts": {
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.115.0",
+    "constructs": "^10.0.0",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.115.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "devpilot-backend",
+  "version": "1.0.0",
+  "description": "Complete AWS serverless backend for DevPilot with Bedrock AI analysis",
+  "scripts": {
+    "install-all": "cd lambda/analyzeRepo && npm install && cd ../mentorChat && npm install && cd ../../infrastructure && npm install",
+    "deploy": "cd infrastructure && npx cdk deploy --all",
+    "destroy": "cd infrastructure && npx cdk destroy --all",
+    "test-local": "node test/test-local.js",
+    "test-deployed": "node test/test-deployed.js",
+    "bootstrap": "cd infrastructure && npx cdk bootstrap"
+  },
+  "keywords": [
+    "aws",
+    "serverless",
+    "bedrock",
+    "lambda",
+    "dynamodb",
+    "api-gateway",
+    "github",
+    "ai",
+    "open-source"
+  ],
+  "author": "DevPilot Team",
+  "license": "MIT",
+  "devDependencies": {
+    "axios": "^1.6.0"
+  }
+}
